@@ -17,7 +17,7 @@
  *   2. Otherwise decode the whole file and flatten the layers.
  *   3. If decoding failed but there is an embedded thumbnail - use it.
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #include <gdk-pixbuf/gdk-pixbuf.h>
 #include <gio/gio.h>

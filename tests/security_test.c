@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Zlib
+// SPDX-License-Identifier: CC0-1.0
 /* Regression tests for crafted (malicious) files: each input sits in a buffer of exactly its own size,
  * so with -fsanitize=address any read past the end fails the test. Run: make check / make check-c. */
 #include <stdint.h>

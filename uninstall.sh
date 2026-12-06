@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Zlib
+# SPDX-License-Identifier: CC0-1.0
 # Removes pdn-pixbuf installed with install.sh.
 # (If you installed the package, remove it with the package manager: sudo apt remove pdn-pixbuf)
 set -e

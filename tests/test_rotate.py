@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: Zlib
+# SPDX-License-Identifier: CC0-1.0
 """Rotating and flipping a multi-layer .pdn through gdk-pixbuf, the way Xviewer does it:
 open the file, rotate the picture (gdk_pixbuf_rotate_simple / flip), save to .pdn.
 

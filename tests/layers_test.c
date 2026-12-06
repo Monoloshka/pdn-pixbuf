@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Zlib
+// SPDX-License-Identifier: CC0-1.0
 /* Layer test: rotating/flipping a multi-layer document without losing layers (pdn_keep.c).
  *
  *   layers_test file.pdn ...

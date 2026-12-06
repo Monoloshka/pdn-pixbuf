@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Zlib
+# SPDX-License-Identifier: CC0-1.0
 """Cinnamon wallpaper test: the real cs_backgrounds.py code and the real libcinnamon-desktop (CinnamonDesktop.BG).
 
 Optional test; needs pdn-pixbuf installed (package or make install), a virtual X server and:

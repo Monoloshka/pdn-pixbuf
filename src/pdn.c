@@ -16,7 +16,7 @@
  * The format was worked out from: pypdn (reader.py), Kaint/Pdn.cpp, Pane/PdnFormat.cpp,
  * paintnotnet/mod.rs and the MS-NRBF specification.
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #include "pdn.h"
 #include "pdn-i18n.h"

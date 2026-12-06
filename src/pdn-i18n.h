@@ -7,7 +7,7 @@
  *
  * Building without translations (e.g. musl without libintl): -DPDN_DISABLE_NLS
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #ifndef PDN_I18N_H
 #define PDN_I18N_H

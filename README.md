@@ -171,11 +171,10 @@ file's menu in the file manager ("Set as Wallpaper") or from the image viewer.
 
 ## License
 
-[zlib](LICENSE). In short:
+[CC0 1.0 Universal](LICENSE): the author has dedicated the code to the public domain. In short:
 
 * you may do anything with the code, including selling it and building it into your own programs;
-* you must not claim that you wrote the original;
-* a modified version (a fork) must be plainly marked as modified;
+* no attribution is required, and a modified version (a fork) does not have to be marked;
 * the software is provided "as is"; the author is not liable for anything.
 
 The test files in `tests/data` come from pypdn and are distributed under MIT (`tests/data/LICENSE-pypdn.txt`).

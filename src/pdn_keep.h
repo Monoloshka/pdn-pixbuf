@@ -1,5 +1,5 @@
 /* pdn_keep.h - rotating, flipping and editing a multi-layer .pdn without losing layers (see pdn_keep.c).
- * SPDX-License-Identifier: Zlib */
+ * SPDX-License-Identifier: CC0-1.0 */
 #ifndef PDN_KEEP_H
 #define PDN_KEEP_H
 

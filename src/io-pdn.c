@@ -13,7 +13,7 @@
  *     other edits as a separate top layer "Edits",
  *     and shows a desktop notification if the layers cannot be kept.
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #define GDK_PIXBUF_ENABLE_BACKEND
 #include <gdk-pixbuf/gdk-pixbuf-io.h>
@@ -645,5 +645,5 @@ fill_info(GdkPixbufFormat *info)
     info->mime_types  = mime_types;
     info->extensions  = extensions;
     info->flags       = GDK_PIXBUF_FORMAT_WRITABLE | GDK_PIXBUF_FORMAT_THREADSAFE;
-    info->license     = "Zlib";
+    info->license     = "CC0-1.0";
 }

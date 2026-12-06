@@ -7,7 +7,7 @@
  *   Layer pixels are not in the graph: every MemoryBlock has the "deferred" flag,
  *   and the data itself (BGRA, chunks gzip-compressed or uncompressed) follows right after MessageEnd.
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #ifndef PDN_H
 #define PDN_H

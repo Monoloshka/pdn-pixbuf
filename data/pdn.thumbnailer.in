@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Zlib
+# SPDX-License-Identifier: CC0-1.0
 [Thumbnailer Entry]
 TryExec=@BINDIR@/pdn-thumbnailer
 Exec=@BINDIR@/pdn-thumbnailer -s %s %u %o

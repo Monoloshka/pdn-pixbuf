@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Zlib
+// SPDX-License-Identifier: CC0-1.0
 /* Round trip: pdn_encode -> pdn_decode must return the same pixels and the same resolution. */
 #include <math.h>
 #include <stdio.h>

@@ -2,6 +2,7 @@
 
 ## 1.2.0 (2026-11-30)
 
+* License changed from zlib to CC0 1.0 Universal (public domain dedication).
 * Focus on gdk-pixbuf on Ubuntu, Debian, Linux Mint and other .deb systems: the Qt plugins,
   the glycin loaders and the recipes for other distributions were removed.
 * Security: the header numbers (width, height, layers) are read within the header; a crafted

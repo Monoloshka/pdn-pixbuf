@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Zlib
+# SPDX-License-Identifier: CC0-1.0
 # Installs pdn-pixbuf (Paint.NET .pdn support for gdk-pixbuf) from source.
 #
 # Installing the .deb package is more convenient (see README.md):

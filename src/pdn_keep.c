@@ -23,7 +23,7 @@
  *
  * Only C99 + pthread, no GLib: kept independent of the gdk-pixbuf module so the C tests can use it.
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #include "pdn_keep.h"
 

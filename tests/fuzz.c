@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Zlib
+// SPDX-License-Identifier: CC0-1.0
 /* Fuzz harness: truncated and randomly corrupted files through every function that reads file data.
  * Build with -fsanitize=address,undefined (make fuzz). Every input lives in a buffer of exactly its
  * own size, so any read past the end is caught.

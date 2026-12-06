@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Zlib
+// SPDX-License-Identifier: CC0-1.0
 /*
  * decode_refs - regression test without Python: flattens the layers of the reference .pdn files and
  * checks the CRC32 of the result against tests/data/expected-crc.txt.

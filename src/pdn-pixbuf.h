@@ -1,4 +1,4 @@
-/* pdn-pixbuf.h - turns the result of pdn_decode() into a GdkPixbuf. SPDX-License-Identifier: Zlib */
+/* pdn-pixbuf.h - turns the result of pdn_decode() into a GdkPixbuf. SPDX-License-Identifier: CC0-1.0 */
 #ifndef PDN_PIXBUF_H
 #define PDN_PIXBUF_H
 

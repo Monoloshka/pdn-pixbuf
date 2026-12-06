@@ -10,7 +10,7 @@
  * pdn_encode_document() - a document with all its layers (this is how a rotated multi-layer file
  * is saved, see pdn_keep.c).
  *
- * SPDX-License-Identifier: Zlib
+ * SPDX-License-Identifier: CC0-1.0
  */
 #include "pdn.h"
 #include "pdn-i18n.h"
